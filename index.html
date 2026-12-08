@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кликер 67</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="stat"><span class="label">Тапы</span><b id="taps">0</b></div>
+      <div class="stat"><span class="label">Монеты</span><b id="coins">0</b></div>
+      <div class="stat"><span class="label">До монеты</span><b id="progress">0/67</b></div>
+    </header>
+
+    <main class="stage">
+      <button id="bigBtn" class="big-btn skin-default">
+        <span id="btnLabel">67</span>
+      </button>
+      <div id="floatLayer" class="float-layer"></div>
+    </main>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="shop">Магазин</button>
+      <button class="tab" data-tab="ach">Достижения</button>
+      <button class="tab" data-tab="stats">Статистика</button>
+    </nav>
+
+    <section id="tab-shop" class="panel active">
+      <h2>Скины кнопки</h2>
+      <div id="shopGrid" class="grid"></div>
+    </section>
+
+    <section id="tab-ach" class="panel">
+      <h2>Достижения</h2>
+      <div id="achGrid" class="grid"></div>
+    </section>
+
+    <section id="tab-stats" class="panel">
+      <h2>Статистика</h2>
+      <div id="statsBox" class="stats-box"></div>
+      <button id="resetBtn" class="danger">Сбросить прогресс</button>
+    </section>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="game.js"></script>
+</body>
+</html>
